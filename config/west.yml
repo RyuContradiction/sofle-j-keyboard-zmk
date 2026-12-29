@@ -14,7 +14,9 @@ manifest:
    #    revision: main 
     - name: eyelash_sofle
       url: https://github.com/a741725193/zmk-sofle
-      revision: main
+      # Pin to the last revision before the ZMK 4.1 DYA port (2026-12-05),
+      # which is compatible with ZMK v0.3.0 used above.
+      revision: cad147725279b0635a3d512ac99f6668bfec3704
     - name: zmk
       remote: zmkfirmware
       revision: v0.3.0
